@@ -55,6 +55,8 @@ Reference implementation / prototyping library: [liboqs-python](https://github.c
 
 ## Quickstart
 
+Install from source. The `pqc-scanner` package on PyPI is an unrelated project; this one's distribution name is `pyhroff-pqc-scanner`, and the command is `pqc-scan`.
+
 ```bash
 git clone https://github.com/Pyhroff/pqc-scanner
 cd pqc-scanner
