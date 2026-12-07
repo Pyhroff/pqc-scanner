@@ -1,8 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" font-family="monospace" font-size="13"><style>.l{opacity:0;animation:s .01s forwards}@keyframes s{to{opacity:1}}</style><rect width="900" height="172" rx="8" fill="#0d1117"/>
-<text class="l" style="animation-delay:0.0s" x="16" y="32" fill="#7ee787" xml:space="preserve">$ pqc-scan tests/</text>
-<text class="l" style="animation-delay:0.4s" x="16" y="54" fill="#c9d1d9" xml:space="preserve">Usage: pqc-scan [OPTIONS] COMMAND [ARGS]...</text>
-<text class="l" style="animation-delay:0.8s" x="16" y="76" fill="#c9d1d9" xml:space="preserve">Try &#x27;pqc-scan --help&#x27; for help.</text>
-<text class="l" style="animation-delay:1.2000000000000002s" x="16" y="98" fill="#c9d1d9" xml:space="preserve">╭─ Error ──────────────────────────────────────────────────────────────────────╮</text>
-<text class="l" style="animation-delay:1.6s" x="16" y="120" fill="#c9d1d9" xml:space="preserve">│ No such command &#x27;tests/&#x27;.                                                    │</text>
-<text class="l" style="animation-delay:2.0s" x="16" y="142" fill="#c9d1d9" xml:space="preserve">╰──────────────────────────────────────────────────────────────────────────────╯</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="831" height="467" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12"><style>.l{opacity:0;animation:s .01s forwards}@keyframes s{to{opacity:1}}</style><rect width="831" height="467" rx="8" fill="#0d1117"/>
+<text class="l" style="animation-delay:0s" x="16" y="30" fill="#7ee787" xml:space="preserve">$ pqc-scan scan app</text>
+<text class="l" style="animation-delay:0.68s" x="16" y="47" fill="#c9d1d9" xml:space="preserve">Scanning app …</text>
+<text class="l" style="animation-delay:0.76s" x="16" y="64" fill="#c9d1d9" xml:space="preserve"></text>
+<text class="l" style="animation-delay:0.84s" x="16" y="81" fill="#ff7b72" xml:space="preserve">━━ QUANTUM-BROKEN  (Shor&#x27;s — replace before a CRQC arrives) (1 finding) ━━</text>
+<text class="l" style="animation-delay:0.92s" x="16" y="98" fill="#c9d1d9" xml:space="preserve"></text>
+<text class="l" style="animation-delay:1.0s" x="16" y="115" fill="#c9d1d9" xml:space="preserve"> File          Ln      Algorithm                Context                         Recommendation</text>
+<text class="l" style="animation-delay:1.08s" x="16" y="132" fill="#c9d1d9" xml:space="preserve"> ──────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text class="l" style="animation-delay:1.16s" x="16" y="149" fill="#c9d1d9" xml:space="preserve"> app/keys.py   1       RSA                      from                            Replace with ML-KEM (FIPS 203)</text>
+<text class="l" style="animation-delay:1.24s" x="16" y="166" fill="#c9d1d9" xml:space="preserve">                                                cryptography.hazmat.primitiv…   for key encapsulation or ML-DSA</text>
+<text class="l" style="animation-delay:1.32s" x="16" y="183" fill="#c9d1d9" xml:space="preserve">                                                import rsa                      (FIPS 204) for signatures —…</text>
+<text class="l" style="animation-delay:1.4s" x="16" y="200" fill="#c9d1d9" xml:space="preserve"></text>
+<text class="l" style="animation-delay:1.48s" x="16" y="217" fill="#e3b341" xml:space="preserve">━━ CLASSICALLY BROKEN  (weak today, independent of quantum) (3 findings) ━━</text>
+<text class="l" style="animation-delay:1.56s" x="16" y="234" fill="#c9d1d9" xml:space="preserve"></text>
+<text class="l" style="animation-delay:1.64s" x="16" y="251" fill="#c9d1d9" xml:space="preserve"> File          Ln      Algorithm                Context                         Recommendation</text>
+<text class="l" style="animation-delay:1.72s" x="16" y="268" fill="#c9d1d9" xml:space="preserve"> ──────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text class="l" style="animation-delay:1.8s" x="16" y="285" fill="#c9d1d9" xml:space="preserve"> app/hash.py   4       MD5                      return                          Replace with hashlib.sha256 or</text>
+<text class="l" style="animation-delay:1.88s" x="16" y="302" fill="#c9d1d9" xml:space="preserve">                                                hashlib.md5(data).hexdigest()   hashlib.sha3_256</text>
+<text class="l" style="animation-delay:1.96s" x="16" y="319" fill="#c9d1d9" xml:space="preserve"> app/hash.py   7       SHA-1                    return                          Replace with hashlib.sha256</text>
+<text class="l" style="animation-delay:2.04s" x="16" y="336" fill="#c9d1d9" xml:space="preserve">                                                hashlib.sha1(data).hexdigest…   (SHA-1 broken since 2017 —</text>
+<text class="l" style="animation-delay:2.12s" x="16" y="353" fill="#c9d1d9" xml:space="preserve">                                                                                SHAttered attack)</text>
+<text class="l" style="animation-delay:2.2s" x="16" y="370" fill="#c9d1d9" xml:space="preserve"> app/hash.py   10      MD5                      return hashlib.new(&quot;md5&quot;,       Replace with hashlib.sha256 or</text>
+<text class="l" style="animation-delay:2.28s" x="16" y="387" fill="#c9d1d9" xml:space="preserve">                                                data).hexdigest()               hashlib.sha3_256</text>
+<text class="l" style="animation-delay:2.36s" x="16" y="404" fill="#c9d1d9" xml:space="preserve"></text>
+<text class="l" style="animation-delay:2.44s" x="16" y="421" fill="#79c0ff" xml:space="preserve">Summary: 1 quantum-broken  ·  3 classically broken  ·  0 quantum-weakened</text>
+<text class="l" style="animation-delay:2.52s" x="16" y="438" fill="#c9d1d9" xml:space="preserve">NIST PQC (Aug 2024): ML-KEM FIPS 203 · ML-DSA FIPS 204 · SLH-DSA FIPS 205</text>
 </svg>
