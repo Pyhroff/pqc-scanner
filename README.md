@@ -21,7 +21,7 @@ pqc-scan ci ./my-service              # CI gate - exits 1 on critical findings
 
 > **Part of the Quantum arc:**
 > [Quantum Collapse](https://github.com/Pyhroff/quantum-collapse) (what breaks when RSA dies) →
-> [Quantum OS](https://github.com/Pyhroff/qec-lab) (the machine that breaks it) →
+> QEC Lab (private companion research; source not publicly available) →
 > **pqc-scanner** (how to survive it)
 
 ---
