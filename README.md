@@ -20,7 +20,7 @@ pqc-scan ci ./my-service              # CI gate - exits 1 on critical findings
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 > **Part of the Quantum arc:**
-> [Quantum Collapse](https://github.com/Pyhroff/quantum-collapse) (what breaks when RSA dies) →
+> Quantum Collapse (private companion simulator — what breaks when RSA dies) →
 > QEC Lab (private companion research; source not publicly available) →
 > **pqc-scanner** (how to survive it)
 
